@@ -10,6 +10,6 @@ public class Blood_and_HoneyTarget : TargetRules
 		Type = TargetType.Game;
 		DefaultBuildSettings = BuildSettingsVersion.V6;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_7;
-		ExtraModuleNames.Add("Blood_and_Honey");
+		ExtraModuleNames.AddRange(new string[] { "Blood_and_Honey" });
 	}
 }
