@@ -25,6 +25,8 @@ public:
 	virtual void TickComponent(float DeltaTime, ELevelTick TickType, FActorComponentTickFunction* ThisTickFunction) override;
 
 private:
+	friend class FMovingPlatformsCompVisualizer;
+
 	//Parameters
 	UPROPERTY(EditAnywhere) FVector MoveOffset;
 	UPROPERTY(EditAnywhere) float Speed = 1.0f;

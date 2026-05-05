@@ -19,6 +19,7 @@ public class Blood_and_HoneyEditor : ModuleRules
 			"GameplayStateTreeModule",
 			"UMG",
 			"Slate",
+			"UnrealEd",
 			"Blood_and_Honey"
 		});
 
