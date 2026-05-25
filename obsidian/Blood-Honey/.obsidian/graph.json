@@ -22,23 +22,23 @@
       }
     },
     {
-      "query": "",
+      "query": "path:art  ",
       "color": {
         "a": 1,
         "rgb": 16711829
       }
     }
   ],
-  "collapse-display": true,
-  "showArrow": false,
+  "collapse-display": false,
+  "showArrow": true,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
+  "lineSizeMultiplier": 2.02439446366782,
+  "collapse-forces": false,
+  "centerStrength": 0.503460207612457,
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 1,
+  "scale": 0.7514342322277564,
   "close": true
 }

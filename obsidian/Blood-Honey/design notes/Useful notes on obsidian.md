@@ -1,6 +1,4 @@
-this is a link to gameplay [[gameplay]]
-
-this is a link to [[your mom]]
+this is a link to [[Useful notes on obsidian]]
 
 ## testheader
 
@@ -31,3 +29,4 @@ for websites [source](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 for images/videos  ![source](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
+you can also just drag and drop images
