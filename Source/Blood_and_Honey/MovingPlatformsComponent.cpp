@@ -9,8 +9,6 @@ UMovingPlatformsComponent::UMovingPlatformsComponent()
 	// Set this component to be initialized when the game starts, and to be ticked every frame.  You can turn these features
 	// off to improve performance if you don't need them.
 	PrimaryComponentTick.bCanEverTick = true;
-
-	// ...
 }
 
 
@@ -19,23 +17,26 @@ void UMovingPlatformsComponent::BeginPlay()
 {
 	Super::BeginPlay();
 
-	//set start location
+	//Set start location
 	StartRelativeLocation = GetRelativeLocation();
 
-	//check for pranav so game doesnt explode
-	if (IsConsistent == true && PressureConsistent == true)
+	//Check for pranav so game doesnt explode
+	if ((IsConsistent == true && PressureConsistent == true) || (IsConsistent == false && PressureConsistent == false))
 	{
-		PressureConsistent = false;
+		MoveEnable = false;
 	}
 
 
 	if (IsConsistent == true)
 	{
-		//compute normalized movement
+		//Compute normalized movement
 		MoveOffsetNorm = MoveOffset;
 		MoveOffsetNorm.Normalize();
 		MaxDistance = MoveOffset.Length();
 	}
+
+	//Check if ticking is required
+	SetComponentTickEnabled(MoveEnable);
 }
 
 
@@ -45,7 +46,7 @@ void UMovingPlatformsComponent::TickComponent(float DeltaTime, ELevelTick TickTy
 	Super::TickComponent(DeltaTime, TickType, ThisTickFunction);
 
 
-	if (IsConsistent == true)
+	if (IsConsistent == true && MoveEnable == true)
 	{
 		//set compute distance
 		CurDistance += DeltaTime * Speed * MoveDir;
@@ -57,9 +58,8 @@ void UMovingPlatformsComponent::TickComponent(float DeltaTime, ELevelTick TickTy
 		//compute and set current location
 		SetRelativeLocation(StartRelativeLocation + MoveOffsetNorm * CurDistance);
 	}
-	else if (PressureConsistent == true) 
+	else if (PressureConsistent == true && MoveEnable == true)
 	{
 
 	}
 }
-

@@ -35,6 +35,9 @@ private:
 	UPROPERTY(EditAnywhere) bool IsConsistent = false;
 	UPROPERTY(EditAnywhere) bool PressureConsistent = false;
 
+	//Enable movement for the component
+	bool MoveEnable = true;
+
 	//compute locations
 	FVector StartRelativeLocation;
 	FVector MoveOffsetNorm;
