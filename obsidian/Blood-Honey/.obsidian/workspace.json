@@ -269,11 +269,10 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "publish:Publish changes...": false
+      "bases:Create new base": false
     }
   },
-  "active": "f643c639fc22f415",
+  "active": "d928a2a8909eae9a",
   "lastOpenFiles": [
     "design notes/Design.md",
     "art/Art.md",
