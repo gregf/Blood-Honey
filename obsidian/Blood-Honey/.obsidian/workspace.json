@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "design notes/Design.md",
+                "file": "coding/gameplay/Inventory System.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Design"
+              "title": "Inventory System"
             }
           }
         ],
@@ -272,27 +272,27 @@
       "bases:Create new base": false
     }
   },
-  "active": "d928a2a8909eae9a",
+  "active": "2d875baef7e2a3ee",
   "lastOpenFiles": [
-    "design notes/Design.md",
-    "art/Art.md",
-    "coding/Coding.md",
     "coding/UI/UI.md",
-    "coding/gameplay/Inventory System.md",
-    "coding/gameplay/combat/Magic Attacks.md",
+    "coding/UI/Start Screen.md",
+    "coding/Misc/Misc.md",
     "coding/gameplay/gameplay.md",
     "coding/gameplay/Movement/Movement.md",
+    "coding/Coding.md",
+    "design notes/Useful notes on obsidian.md",
+    "design notes/Design.md",
+    "art/Art.md",
+    "coding/gameplay/Inventory System.md",
+    "coding/gameplay/combat/Magic Attacks.md",
     "coding/UI/Stop Menu.md",
-    "coding/UI/Start Screen.md",
     "art/Characters/Bosses",
     "art/Characters/Bosses/Bosses.md",
     "design notes/Lore.md",
-    "design notes/Useful notes on obsidian.md",
     "coding/gameplay/combat/Combat.md",
     "coding/gameplay/combat/Attacks.md",
     "Usefull notes.md",
     "coding/Misc",
-    "coding/Misc/Misc.md",
     "coding/UI",
     "art/Characters/Characters.md",
     "your mom.md",
