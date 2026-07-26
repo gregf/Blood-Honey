@@ -4,6 +4,40 @@
     "type": "split",
     "children": [
       {
+        "id": "c2b810e83652f93f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e86cc0858297eada",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "code/systems/cutscenes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cutscenes"
+            }
+          },
+          {
+            "id": "b9bf46fec608ec8e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "code/systems/cutscenes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cutscenes"
+            }
+          }
+        ]
+      },
+      {
         "id": "e45815462784b2fd",
         "type": "tabs",
         "children": [
@@ -18,51 +52,8 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
-          },
-          {
-            "id": "e86cc0858297eada",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "design/narrative/plot.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "plot"
-            }
-          },
-          {
-            "id": "bc865e0d27836177",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "design/narrative/characters.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "characters"
-            }
-          },
-          {
-            "id": "9e4f1d340674c2cf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "design/core gameplay/difficulty.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "difficulty"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "vertical"
@@ -224,35 +215,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "9e4f1d340674c2cf",
+  "active": "d928a2a8909eae9a",
   "lastOpenFiles": [
-    "design/core gameplay/accessibility.md",
-    "design/quests/side.md",
-    "design/narrative/characters.md",
+    "code/systems/cutscenes.md",
+    "code/systems/crafting and upgrades.md",
+    "tags/design tags/design systems.md",
+    "tags/code tags/code systems.md",
+    "design/narrative/cutscenes.md",
+    "design/design uiux/inventory.md",
+    "design/design uiux/map screen.md",
+    "design/design uiux/character creation.md",
+    "design/design uiux/hud.md",
+    "design/design uiux/settings.md",
+    "design/design uiux/quests.md",
+    "tags/design tags/design uiux.md",
+    "tags/code tags/code.md",
     "design/lore/tech.md",
     "design/lore/politics.md",
-    "design/lore/factions.md",
-    "design/lore/history.md",
-    "design/narrative/plot.md",
-    "design/systems/respawning.md",
-    "code/systems/respawning.md",
-    "design/world/fast travel.md",
-    "design/world/summons.md",
-    "design/world/arenas.md",
-    "code/combat/summons.md",
-    "design/quests/secret.md",
+    "design/narrative/characters.md",
     "design/quests/main.md",
-    "design/systems/crafting and upgrades.md",
-    "design/systems/new game +.md",
-    "code/code uiux/uiux.md",
-    "art/art uiux/uiux.md",
     "tags/design tags/quests.md",
-    "tasks tools",
-    "tags/code tags/code.md",
-    "art/art uiux/character creation.md",
-    "tags/design tags/design uiux.md",
+    "tags/design tags/Cutscenes.md",
+    "code/systems/currency.md",
+    "tags/design tags/core gameplay.md",
+    "code/code uiux/map screen.md",
+    "code/player/camera.md",
+    "tags/code tags/player.md",
     "tags/code tags/code uiux.md",
-    "tags/art tags/art uiux.md",
+    "code/systems/inventory.md",
+    "tasks tools",
     "art/art uiux",
     "art/characters",
     "art/environment",
