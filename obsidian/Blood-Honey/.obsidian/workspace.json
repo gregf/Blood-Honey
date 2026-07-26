@@ -53,12 +53,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "design/lore/history.md",
+                "file": "design/core gameplay/difficulty.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "history"
+              "title": "difficulty"
             }
           }
         ],
@@ -226,10 +226,14 @@
   },
   "active": "9e4f1d340674c2cf",
   "lastOpenFiles": [
-    "design/narrative/plot.md",
+    "design/core gameplay/accessibility.md",
+    "design/quests/side.md",
+    "design/narrative/characters.md",
+    "design/lore/tech.md",
     "design/lore/politics.md",
-    "design/lore/history.md",
     "design/lore/factions.md",
+    "design/lore/history.md",
+    "design/narrative/plot.md",
     "design/systems/respawning.md",
     "code/systems/respawning.md",
     "design/world/fast travel.md",
@@ -240,8 +244,6 @@
     "design/quests/main.md",
     "design/systems/crafting and upgrades.md",
     "design/systems/new game +.md",
-    "design/narrative/characters.md",
-    "design/quests/side.md",
     "code/code uiux/uiux.md",
     "art/art uiux/uiux.md",
     "tags/design tags/quests.md",
@@ -251,8 +253,6 @@
     "tags/design tags/design uiux.md",
     "tags/code tags/code uiux.md",
     "tags/art tags/art uiux.md",
-    "tags/art tags/art.md",
-    "art/art uiux/settings.md",
     "art/art uiux",
     "art/characters",
     "art/environment",
