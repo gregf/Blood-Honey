@@ -1,1 +1,1 @@
-[[design]] [[tags/design tags/quests]]
+[[design]] [[quests]]
