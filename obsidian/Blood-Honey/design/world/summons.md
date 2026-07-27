@@ -1,3 +1,4 @@
+[[design]] [[world]]
 the player can summon an npc to aid during difficult fights.
 
 in the lore you are summoning a member of your old unit to aid you in getting revenge
