@@ -5,7 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "path:design  ",
@@ -35,10 +35,10 @@
   "nodeSizeMultiplier": 1.00155925155925,
   "lineSizeMultiplier": 1.99989604989605,
   "collapse-forces": true,
-  "centerStrength": 0.524948024948025,
-  "repelStrength": 9.41787941787942,
+  "centerStrength": 0.430795847750865,
+  "repelStrength": 10.6228373702422,
   "linkStrength": 0.74948024948025,
-  "linkDistance": 240,
-  "scale": 0.4152603742531912,
+  "linkDistance": 58,
+  "scale": 0.5821879428270755,
   "close": true
 }

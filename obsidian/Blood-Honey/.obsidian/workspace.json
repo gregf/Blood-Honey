@@ -6,6 +6,7 @@
       {
         "id": "c2b810e83652f93f",
         "type": "tabs",
+        "dimension": 37.5,
         "children": [
           {
             "id": "e86cc0858297eada",
@@ -13,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "code/combat/summons.md",
+                "file": "tags/code tags/code.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "summons"
+              "title": "code"
             }
           }
         ]
@@ -26,6 +27,7 @@
       {
         "id": "e45815462784b2fd",
         "type": "tabs",
+        "dimension": 62.5,
         "children": [
           {
             "id": "d928a2a8909eae9a",
@@ -203,6 +205,9 @@
   },
   "active": "d928a2a8909eae9a",
   "lastOpenFiles": [
+    "tags/code tags/code.md",
+    "tags/art tags/art.md",
+    "tags/design tags/design.md",
     "code/systems/cutscenes.md",
     "code/combat/summons.md",
     "design/world/summons.md",
@@ -217,7 +222,6 @@
     "design/design uiux/settings.md",
     "design/design uiux/quests.md",
     "tags/design tags/design uiux.md",
-    "tags/code tags/code.md",
     "design/lore/tech.md",
     "design/lore/politics.md",
     "design/narrative/characters.md",
@@ -227,8 +231,6 @@
     "code/systems/currency.md",
     "tags/design tags/core gameplay.md",
     "code/code uiux/map screen.md",
-    "code/player/camera.md",
-    "tags/code tags/player.md",
     "tasks tools",
     "art/art uiux",
     "art/characters",
