@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "tags/design tags/design systems.md",
+                "file": "code/code uiux/settings.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "design systems"
+              "title": "settings"
             }
           }
         ]
@@ -205,8 +205,16 @@
       "bases:Create new base": false
     }
   },
-  "active": "d928a2a8909eae9a",
+  "active": "e86cc0858297eada",
   "lastOpenFiles": [
+    "code/code uiux/uiux.md",
+    "tags/art tags/art.md",
+    "code/code uiux/settings.md",
+    "tags/code tags/code uiux.md",
+    "tags/code tags/code.md",
+    "code/code uiux/character creation.md",
+    "code/code uiux/inventory.md",
+    "code/code uiux/map screen.md",
     "tags/design tags/design systems.md",
     "design/systems/dialogue.md",
     "design/systems/manual save.md",
@@ -225,14 +233,6 @@
     "design/core gameplay/exploration.md",
     "design/core gameplay/difficulty to progression.md",
     "design/core gameplay/gameplay loop.md",
-    "tags/design tags/core gameplay.md",
-    "design/quests/secret.md",
-    "design/quests/side.md",
-    "design/quests/main.md",
-    "tags/design tags/quests.md",
-    "design/lore/politics.md",
-    "design/lore/factions.md",
-    "design/lore/history.md",
     "tasks tools",
     "art/art uiux",
     "art/characters",
