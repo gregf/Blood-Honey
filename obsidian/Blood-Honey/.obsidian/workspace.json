@@ -67,12 +67,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "code/code uiux/settings.md",
+                "file": "code/player/stats.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "settings"
+              "title": "stats"
             }
           }
         ],
@@ -242,12 +242,17 @@
   },
   "active": "a477e711fa8ea62a",
   "lastOpenFiles": [
+    "code/player/interact.md",
+    "code/player/movement.md",
+    "code/player/camera lock on.md",
+    "code/player/camera.md",
+    "code/combat/magic.md",
+    "code/code uiux/settings.md",
     "tags/code tags/code uiux.md",
     "code/code uiux/uiux.md",
     "code/combat/multi spec.md",
     "code/combat/melee.md",
     "code/combat/misc classes.md",
-    "code/combat/magic.md",
     "code/combat/ranged.md",
     "code/combat/summons.md",
     "code/ai/pathfinding.md",
@@ -258,16 +263,11 @@
     "code/code uiux/hud.md",
     "code/code uiux/inventory.md",
     "code/code uiux/map screen.md",
-    "code/code uiux/settings.md",
     "tags/art tags/art.md",
     "tags/code tags/code.md",
     "tags/design tags/design systems.md",
     "design/systems/dialogue.md",
     "design/systems/manual save.md",
-    "design/systems/respawning.md",
-    "design/systems/crafting and upgrades.md",
-    "design/systems/settings.md",
-    "design/systems/auto save.md",
     "tasks tools",
     "art/art uiux",
     "art/characters",
