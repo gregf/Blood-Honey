@@ -11,3 +11,5 @@
 - ~~overall settings not changing the rest~~
 - settings not applying
 - ~~"Custom" setting for overall not being applied after changing other settings~~
+- escape menu with esc button
+- auto-apply when you exit the menu window
